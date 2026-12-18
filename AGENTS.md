@@ -18,3 +18,7 @@ python -m uvicorn app.main:app --env-file .env --host 127.0.0.1 --port 8000 --wo
 브라우저에서 http://127.0.0.1:8000 을 엽니다.
 
 `VALIDATION.md`의 서버와 프론트엔드 검증 절차를 따른다.
+
+## 사용 안내 관리
+
+README.md의 사용 순서, AI 활용 및 분류가 끝나면 무엇을 확인하나요? 항목을 실제 동작과 맞춘다. 원본 화면은 공개 developer-portfolio 저장소의 screens 경로를 사용한다.
