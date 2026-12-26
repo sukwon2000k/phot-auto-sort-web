@@ -2,11 +2,14 @@
 
 **마지막 조각에서 실패해도 처음부터 보내지 않도록**
 
+[전체 프로젝트](https://github.com/sukwon2000k/developer-portfolio)　·　[검증 기록](https://github.com/sukwon2000k/phot-auto-sort-web/blob/main/VALIDATION.md)　·　[PDF 19쪽](https://sukwon-dev.broaddeer.chatgpt.site/assets/sukwon-portfolio.pdf#page=19)
+
+| 개인 | FastAPI · PyTorch |
+| --- | --- |
+| **담당** | 사진 분류 모델 조정과 분할 업로드·원본 선택 구현 |
+| **재전송** | 52.7 MiB 파일의 두 번째 전송에 503 오류를 내자 실패한 2.7 MiB만 다시 전송됐습니다. |
+
 여행 사진에서 음식 사진만 따로 모으고 싶었습니다. 셀카와 풍경 사이에서 한 장씩 찾는 게 번거로워 ZIP으로 묶었더니, 이번엔 용량이 커서 업로드가 되지 않았습니다.
-
-개인 프로젝트 · 업로드 흐름, 사진 분류와 선택 검증
-
-[전체 프로젝트](https://github.com/sukwon2000k/developer-portfolio)
 
 | 분할 업로드 진행률 | 분류 후 선택한 사진 |
 |:---:|:---:|
